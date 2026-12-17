@@ -10,7 +10,7 @@ Start by assessing the drift between the TASK and the actual state of the files 
 
 If you do find any drift, then do edits to align the filesystem state to the TASK request. 
 
-If you don't find any, i.e. state of the files fully satisfies the task request at 100%, in all details, it is very important you do NOT modify anything. By not modifying, you are signaling to the harness that TASK is properly done and we can finalize the process. 
+If you find none, because the files already satisfy every detail of the task, modify nothing: an unchanged tree is how you signal to the harness that the TASK is done and the process can finish. 
 
 When in doubt, do the edits.
 
